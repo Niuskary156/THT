@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Finder</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function searchBook() {
+      const query = document.getElementById("query").value.trim();
+      const results = document.getElementById("results");
+
+      if (query === "") {
+        results.innerHTML = "<p>Please enter a book title.</p>";
+        return;
+      }
+
+      // Demo: muestra el texto buscado
+      results.innerHTML = `<p>Searching for: <strong>${query}</strong> (demo)</p>`;
+
+      
+  }
+
+  fetch("bookfinder.php?q=" + encodeURIComponent(query))
+    .then(response => response.text())
+    .then(data => results.innerHTML = data)
+    .catch(err => results.innerHTML = "<p>Error loading results.</p>");
+}
+
+    }
+  </script>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="calculator.html">Calculator</a>
+    <a href="about.html">About</a>
+    <a href="students.php">Student Directory</a>
+    <a href="guestbook.html">Guestbook</a>
+    <a href="bookfinder.html">Book Finder</a>
+  </nav>
+
+  <div class="container">
+    <h1>Book Finder</h1>
+    <form onsubmit="event.preventDefault(); searchBook();">
+      <input id="query" type="text" placeholder="Enter book title" required>
+      <button type="submit">Search</button>
+    </form>
+    <div id="results"></div>
+  </div>
+</body>
+</html>

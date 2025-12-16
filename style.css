@@ -1,0 +1,118 @@
+@charset "utf-8";
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fondo con degradado */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f0f4ff, #dbeafe);
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Barra de navegación */
+nav {
+  background: #1e3a8a;       /* azul oscuro */
+  padding: 15px;
+  display: flex;             /* activa flexbox */
+  justify-content: center;   /* centra los links */
+  gap: 25px;                 /* espacio entre links */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Links dentro del nav */
+nav a {
+  color: #f9fafb;            /* blanco */
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #facc15;            /* amarillo al pasar el mouse */
+}
+
+/* Barra de navegación */
+nav {
+  background: #1e3a8a; /* azul oscuro */
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+nav a {
+  color: #f9fafb;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #facc15; /* amarillo */
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Títulos */
+h1, h2 {
+  color: #1e40af;
+  margin-bottom: 20px;
+}
+
+/* Párrafos */
+p {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+/* Botones */
+button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* Formularios */
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Resultados */
+#result, #results {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #065f46; /* verde */
+}
+

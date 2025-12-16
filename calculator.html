@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function calculate() {
+      let num1 = parseFloat(document.getElementById("num1").value);
+      let num2 = parseFloat(document.getElementById("num2").value);
+      let op = document.getElementById("op").value;
+      let result;
+
+      switch(op) {
+        case "+": result = num1 + num2; break;
+        case "-": result = num1 - num2; break;
+        case "*": result = num1 * num2; break;
+        case "/": result = num2 !== 0 ? num1 / num2 : "Error"; break;
+        default: result = "Invalid operation";
+      }
+
+      document.getElementById("result").innerText = "Result: " + result;
+    }
+  </script>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="calculator.html">Calculator</a>
+    <a href="about.html">About</a>
+    <a href="students.php">Student Directory</a>
+    <a href="guestbook.html">Guestbook</a>
+    <a href="bookfinder.html">Book Finder</a>
+  </nav>
+
+  <div class="container">
+    <h1>Simple Calculator</h1>
+    <form onsubmit="event.preventDefault(); calculate();">
+      <input id="num1" type="number" placeholder="First number" required>
+      <select id="op">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+      </select>
+      <input id="num2" type="number" placeholder="Second number" required>
+      <button type="submit">Calculate</button>
+    </form>
+    <p id="result"></p>
+  </div>
+</body>
+</html>
